@@ -1,7 +1,7 @@
 package com.serilum.tntbreaksbedrock;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.tntbreaksbedrock.forge.config.IntegrateForgeConfig;
 import com.serilum.tntbreaksbedrock.util.Reference;
 import net.minecraftforge.fml.common.Mod;

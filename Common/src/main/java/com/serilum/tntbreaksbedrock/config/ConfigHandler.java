@@ -1,6 +1,6 @@
 package com.serilum.tntbreaksbedrock.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.tntbreaksbedrock.util.Reference;
 
 import java.util.Arrays;
